@@ -18,6 +18,9 @@ As of now the options we are exploring are:
 
 ## A state-full design for workload distribution
 
+We discuss this design and it's impact - with pros and cons in a separate Wiki page [here](https://github.com/airavata-courses/spring17-workload-management/wiki/A-state-full-design-for-workload-management)
+
 ## A state-less design for workload distribution
 
+We discuss this design and it's impact - with pros and cons in a separate Wiki page [here](https://github.com/airavata-courses/spring17-workload-management/wiki/A-state-less-design-for-workload-management)
 
