@@ -8,6 +8,12 @@ Again, from our preliminary analysis we can assert that these solutions may not 
 
 ![test example for discussing workload management](https://iu.box.com/shared/static/liwczahloyyypvckqyywrlyynmbg45ju.png)
 
+* Microservice-A: A typical gateway middleware micro-service, which will receive job submission requests - either via an API client, or UI.
+* Microservice-B: A micro-service which performs data staging, i.e. performs file transfer to/from the cloud. These could be input files needed for a job to execute, directories per job, etc.
+* Microservice-C: A micro-service which submits the job to appropriate endpoint, eg: an HPC cluster, or Mesos. This micro-service also monitors the job for completion or failure.
+* Microservice-D: Micro-service to fetches the generated job output file. This could also be the error file if job fails.
+
+_These micro-services are just for demonstration purposes, and solely used for discussions related to workload distribution_
 ## Possible design solutions
 
 The problem is how to make each micro-service work independently with concrete distributed communication infrastructure. We can think of it as a workflow where each micro-service does it's part of work and communicates the output. The next underlying micro-service identifies and picks up that output and takes it further towards the final outcome. The crux here is, none of the micro-services need to worry about other micro-services in a pipeline. 
