@@ -10,6 +10,8 @@ Again, from our preliminary analysis we can assert that these solutions may not 
 
 ## Possible design solutions
 
+The problem is how to make each micro-service work independently with concrete distributed communication infrastructure. We can think of it as a workflow where each micro-service does it's part of work and communicates the output. The next underlying micro-service identifies and picks up that output and takes it further towards the final outcome. The crux here is, none of the micro-services need to worry about other micro-services in a pipeline. 
+
 As of now the options we are exploring are:
 1. A state-full design (synchronous/asynchronous)
 2. A state-less design (asynchronous)
@@ -17,7 +19,5 @@ As of now the options we are exploring are:
 ## A state-full design for workload distribution
 
 ## A state-less design for workload distribution
-
-
 
 
