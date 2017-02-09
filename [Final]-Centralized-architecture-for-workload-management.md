@@ -1,4 +1,4 @@
-# A centralized - Apache Mesos-Aurora Inspired - Architecture
+# A centralized - Apache Aurora Inspired - Architecture
 
 ## The idea/motivation
 * This idea has been motivated from an understanding of the Aurora/Mesos architecture, and how they function. We have the orchestrator (will eventually be HA using zookeeper), which will centrally maintain the state of an experiment – in short the status of the tasks it composes. Based on the type of job request, it will fetch the task execution DAG – this DAG will be made pre-available to the orchestrator via a graph database (debatable), and this DAG is nothing but a definition of sequence of tasks needed for that experiment (not the implementation of tasks).
