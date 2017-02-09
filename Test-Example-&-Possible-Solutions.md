@@ -30,3 +30,6 @@ We discuss this design and it's impact - with pros and cons in a separate Wiki p
 
 We discuss this design and it's impact - with pros and cons in a separate Wiki page [here](https://github.com/airavata-courses/spring17-workload-management/wiki/A-state-less-design-for-workload-management)
 
+## A centralized, Apache Mesos/Aurora inspired architecture
+
+We discuss this design and it's impact - with pros and cons in a separate Wiki page [here](https://github.com/airavata-courses/spring17-workload-management/wiki/%5BFinal%5D-Centralized-architecture-for-workload-management)
