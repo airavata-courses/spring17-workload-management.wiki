@@ -9,7 +9,8 @@ Here are the pages which explain all of this in detail,
 * A state-full design : [reference](https://github.com/airavata-courses/spring17-workload-management/wiki/1.-A-state-full-design-for-workload-management)
 * A state-less design : [reference](https://github.com/airavata-courses/spring17-workload-management/wiki/2.-A-state-less-design-for-workload-management)
 * Final Design : [reference](https://github.com/airavata-courses/spring17-workload-management/wiki/%5BFinal%5D-Centralized-architecture-for-workload-management)
-* Messaging infrastructures : [reference](https://github.com/airavata-courses/spring17-workload-management/wiki/Messaging-infrastructures)
+* Messaging infrastructures : [reference](https://github.com/airavata-courses/spring17-workload-management/wiki/Messaging-infrastructures)   
+
 ## Solution Evaluations   
 Above WiKi links best explains each solution and its pros and cons. Thanks to dev@airavata.apache.org and class discussions We have been able to come towards the architectural consensus.   
 ## Conclusion
