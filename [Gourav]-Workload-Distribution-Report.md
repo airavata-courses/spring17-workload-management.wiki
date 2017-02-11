@@ -16,7 +16,7 @@ Thanks to our understanding of Apache Mesos/Aurora architecture, we were able to
 * [KB] Messaging infrastructures : [Wiki link](https://github.com/airavata-courses/spring17-workload-management/wiki/Messaging-infrastructures)
 
 ## Solution Evaluations
-Each Wiki page has a detailed analysis of the respective topic. Based on the Apache Airavata mailing list discussions, we evaluated all possible solutions and had a conceptual agreement towards the Mesos inspired design.
+Each Wiki page has a detailed analysis of the respective topic. Based on the Apache Airavata mailing list discussions ([see here](http://mail-archives.apache.org/mod_mbox/airavata-dev/201702.mbox/%3CFAC2EB20-DE9D-466D-A803-48A42290F5C7%40indiana.edu%3E)), we evaluated all possible solutions and had a conceptual agreement towards the Mesos inspired design.
 
 ## Conclusion
 We have decided to start a proof-of-concept implementation of the finalized design (Mesos inspired centralized architecture). We will be creating Git issues targeting main building blocks of the design, and members are free to take up and start working on each component as they wish. There will be new Wiki pages added subsequently as we make progress. This will include instructions to build/compile, deploy, and run the code.
