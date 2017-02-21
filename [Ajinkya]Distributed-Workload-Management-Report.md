@@ -7,7 +7,7 @@ We had to go through quite a few iterations to come up with this solution. There
 First, we started with state-full vs state-less design and obvious inclination was always towards state-less. This design decisions motivated us to think trough centralized vs decentralized architecture.   
 Still, there are quite a few implementation concerns we are yet to address like which messaging infrastructure will best serve the need.  
  
-Here are the pages which explain all of this in detail, 
+Here are the pages which explain everything in detail, 
 * A state-full design : [reference](https://github.com/airavata-courses/spring17-workload-management/wiki/1.-A-state-full-design-for-workload-management)
 * A state-less design : [reference](https://github.com/airavata-courses/spring17-workload-management/wiki/2.-A-state-less-design-for-workload-management)
 * Final Design : [reference](https://github.com/airavata-courses/spring17-workload-management/wiki/%5BFinal%5D-Centralized-architecture-for-workload-management)
