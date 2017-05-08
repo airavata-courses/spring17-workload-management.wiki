@@ -55,7 +55,6 @@ CONTAINER ID        IMAGE                               COMMAND                 
 65e5cc19e9c3        goshenoy/workloadworkers:2.0        "/bin/sh -c 'sh wo..."   7 days ago          Up 7 days                                                                                    workers
 e432fd4285f3        goshenoy/workloadscheduler:2.0      "/start-scheduler.sh"    7 days ago          Up 7 days                                                                                    scheduler
 3ce7f7b046f7        goshenoy/workloadorchestrator:2.0   "/start-orchestrat..."   7 days ago          Up 7 days                                                                                    orchestrator
-b930d40eb654        phpmyadmin/phpmyadmin:4.6.4-1       "/run.sh"                10 days ago         Up 8 days           0.0.0.0:80->80/tcp                                                       phpmyadmin
 4875767ee016        mysql:latest                        "docker-entrypoint..."   11 days ago         Up 8 days           3306/tcp                                                                 mysqldb
 4872c83793e6        zookeeper                           "/docker-entrypoin..."   11 days ago         Up 8 days           2181/tcp, 2888/tcp, 3888/tcp                                             zookeeper
 c1d13b2d548c        goshenoy/rabbitmq:1.0               "docker-entrypoint..."   12 days ago         Up 8 days           4369/tcp, 5671-5672/tcp, 15671/tcp, 25672/tcp, 0.0.0.0:8085->15672/tcp   rabbitmq
