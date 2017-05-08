@@ -103,7 +103,9 @@ total 60
 exit
 ```
 
-* If you wish to see logs of any container, make use of the ```docker logs``` command as follows:
+* If you wish to see logs for any container, make use of the ```docker logs``` command as follows (use the ```-f``` flag if you wish to stream the logs in realtime; to exit press CNTRL+C):
 ```cmd
 $ docker logs -f <container-name>
 ```
+
+## **~~ Thank You ~~**
