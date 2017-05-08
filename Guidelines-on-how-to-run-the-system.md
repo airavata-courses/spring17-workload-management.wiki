@@ -66,8 +66,22 @@ If you see output similar to this - note the number of containers, and see if it
 ## Playing around with the User Interface
 The ```API Server``` container has a web-app deployed within a JETTY server, and exposes the User Interface (HTML) on port ```8080```. 
 
-To load the UI, please visit ```http://localhost:8080/workload```. You should see a web page as follows:
+To load the UI, please visit ```http://localhost:8080/workload```. You should see a web page as follows (_**please note**: initially you will see an empty table, because there are no jobs in your mysql database as you just started your container_):
 
 ![workload ui](https://gouravshenoy.github.io/images/distributed-tax-ex-ui.png)
 
 You can now play around with the User Interface by submitting jobs and tracking the progress in realtime.
+
+## Extras/Debugging
+* Managing the mysql database:
+If you want to manage your MySQL database, we recommend starting a ```PHPMYADMIN``` container for mysql, and linking it with the ```mysql``` database container as follows:
+```cmd
+$ docker run --name phpmyadmin --link mysqldb:mysqlhost -p 80:80 -e PMA_HOST=mysqlhost -e PMA_PORT=3306 -d phpmyadmin/phpmyadmin:4.6.4-1
+```
+  You can now visit ```http://localhost/``` to open the phpmyadmin dashboard and login using ```root/root``` credentials.
+
+* Managing the RabbitMQ broker:
+If you want to manage the ```rabbitmq``` container to check for any blocked messages, etc, visit ```http://localhost:8085``` to open the rabbitmq management dashboard and login using ```airavata/airavata``` credentials.
+
+* Managing the Zookeeper nodes:
+If you want to manage the ```zookeeper``` container to track the nodes created, you will need to install zookeeper-cli ```ZKCli.sh```.
