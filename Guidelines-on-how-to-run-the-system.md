@@ -60,3 +60,14 @@ b930d40eb654        phpmyadmin/phpmyadmin:4.6.4-1       "/run.sh"               
 4872c83793e6        zookeeper                           "/docker-entrypoin..."   11 days ago         Up 8 days           2181/tcp, 2888/tcp, 3888/tcp                                             zookeeper
 c1d13b2d548c        goshenoy/rabbitmq:1.0               "docker-entrypoint..."   12 days ago         Up 8 days           4369/tcp, 5671-5672/tcp, 15671/tcp, 25672/tcp, 0.0.0.0:8085->15672/tcp   rabbitmq
 ```
+
+If you see output similar to this - note the number of containers, and see if it matches your output. ```CONTAINER ID``` will be different as it is randomly generated, but ```IMAGE``` and ```NAMES``` should match. Also very important the ```STATUS``` should be always **UP**. If all these match, then congratulations!
+
+## Playing around with the User Interface
+The ```API Server``` container has a web-app deployed within a JETTY server, and exposes the User Interface (HTML) on port ```8080```. 
+
+To load the UI, please visit ```http://localhost:8080/workload```. You should see a web page as follows:
+
+![workload ui](https://gouravshenoy.github.io/images/distributed-tax-ex-ui.png)
+
+You can now play around with the User Interface by submitting jobs and tracking the progress in realtime.
