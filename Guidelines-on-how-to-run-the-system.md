@@ -85,3 +85,25 @@ If you want to manage the ```rabbitmq``` container to check for any blocked mess
 
 * Managing the Zookeeper nodes:
 If you want to manage the ```zookeeper``` container to track the nodes created, you will need to install zookeeper-cli ```ZKCli.sh```.
+
+* At any point, if you wish to get inside one of the containers (containers are essentially light-weight VMs), and view the logs or check the status, etc; you can do so by SSH'ing into the containers, by making use of the ```docker exec``` command as follows:
+```cmd
+$ docker exec -it <container-name> bash
+```
+Example: If you want to get inside the **workers** container, run the following:
+```cmd
+$ docker exec -it workers bash  
+[root@65e5cc19e9c3 spring17-workload-management]# 
+[root@65e5cc19e9c3 spring17-workload-management]# ls -l logs/
+total 60
+-rw-r--r-- 1 root root 21949 Apr 30 17:31 datastaging.log
+-rw-r--r-- 1 root root 16582 Apr 30 17:30 jobsubmission.log
+-rw-r--r-- 1 root root  8216 Apr 30 17:31 monitoring.log
+[root@65e5cc19e9c3 spring17-workload-management]# exit
+exit
+```
+
+* If you wish to see logs of any container, make use of the ```docker logs``` command as follows:
+```cmd
+$ docker logs -f <container-name>
+```
